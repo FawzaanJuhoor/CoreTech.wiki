@@ -141,6 +141,7 @@ Open Oracle SQL Developer or your preferred tool.
 Run the script:
 
 @database/coretech.sql
+
 Add your database credentials in the DBConnection.java File.
 
 
