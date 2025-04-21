@@ -134,6 +134,8 @@ You can explore the UI design mockup via Figma:
    ```bash
    git clone <https://github.com/FawzaanJuhoor/CoreTech.git>
 
+   Add your database credentials in the DBConnection.java File.
+
 2. **Set Up the Database**
 
 Open Oracle SQL Developer or your preferred tool.
